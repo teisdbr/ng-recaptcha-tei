@@ -31,6 +31,14 @@
     "@angular-devkit/core" "19.0.0"
     rxjs "7.8.1"
 
+"@angular-devkit/architect@>= 0.1900.0 < 0.2000.0":
+  version "0.1902.19"
+  resolved "https://registry.yarnpkg.com/@angular-devkit/architect/-/architect-0.1902.19.tgz#de932b62fcb3f31fad542988ebd766114b03f48d"
+  integrity sha512-iexYDIYpGAeAU7T60bGcfrGwtq1bxpZixYxWuHYiaD1b5baQgNSfd1isGEOh37GgDNsf4In9i2LOLPm0wBdtgQ==
+  dependencies:
+    "@angular-devkit/core" "19.2.19"
+    rxjs "7.8.1"
+
 "@angular-devkit/architect@^0.1402.1":
   version "0.1402.11"
   resolved "https://registry.npmjs.org/@angular-devkit/architect/-/architect-0.1402.11.tgz"
@@ -144,6 +152,18 @@
     rxjs "7.8.1"
     source-map "0.7.4"
 
+"@angular-devkit/core@19.2.19", "@angular-devkit/core@>= 19.0.0 < 20.0.0":
+  version "19.2.19"
+  resolved "https://registry.yarnpkg.com/@angular-devkit/core/-/core-19.2.19.tgz#371b917a0a3f0f14c07a6b99813ba05d5ffe4aea"
+  integrity sha512-JbLL+4IMLMBgjLZlnPG4lYDfz4zGrJ/s6Aoon321NJKuw1Kb1k5KpFu9dUY0BqLIe8xPQ2UJBpI+xXdK5MXMHQ==
+  dependencies:
+    ajv "8.17.1"
+    ajv-formats "3.0.1"
+    jsonc-parser "3.3.1"
+    picomatch "4.0.2"
+    rxjs "7.8.1"
+    source-map "0.7.4"
+
 "@angular-devkit/schematics@14.2.11":
   version "14.2.11"
   resolved "https://registry.npmjs.org/@angular-devkit/schematics/-/schematics-14.2.11.tgz"
@@ -166,6 +186,17 @@
     ora "5.4.1"
     rxjs "7.8.1"
 
+"@angular-devkit/schematics@>= 19.0.0 < 20.0.0":
+  version "19.2.19"
+  resolved "https://registry.yarnpkg.com/@angular-devkit/schematics/-/schematics-19.2.19.tgz#fc9b41372c2f080721673b357d7d8a5fd33d5941"
+  integrity sha512-J4Jarr0SohdrHcb40gTL4wGPCQ952IMWF1G/MSAQfBAPvA9ZKApYhpxcY7PmehVePve+ujpus1dGsJ7dPxz8Kg==
+  dependencies:
+    "@angular-devkit/core" "19.2.19"
+    jsonc-parser "3.3.1"
+    magic-string "0.30.17"
+    ora "5.4.1"
+    rxjs "7.8.1"
+
 "@angular-devkit/schematics@^14.2.1":
   version "14.2.13"
   resolved "https://registry.npmjs.org/@angular-devkit/schematics/-/schematics-14.2.13.tgz"
@@ -177,59 +208,64 @@
     ora "5.4.1"
     rxjs "6.6.7"
 
-"@angular-eslint/builder@19.0.0-alpha.0":
-  version "19.0.0-alpha.0"
-  resolved "https://registry.npmjs.org/@angular-eslint/builder/-/builder-19.0.0-alpha.0.tgz"
-  integrity sha512-Z2Kj64U8qv632ebzC0mXzt4Jod0UiDXKyzZSIWZiMpE+Dudg+4Bwjv3MY+dAXC2XzoNCU2eOSeRBuG8cIxuPLw==
-
-"@angular-eslint/bundled-angular-compiler@19.0.0-alpha.0":
-  version "19.0.0-alpha.0"
-  resolved "https://registry.npmjs.org/@angular-eslint/bundled-angular-compiler/-/bundled-angular-compiler-19.0.0-alpha.0.tgz"
-  integrity sha512-vwVKSbPUNb86vg3FaPMZEfAN0EGPhxUOoHcYZ2LntNq2GK4o06BoK1ZqVe2uurvmuGXEuvnZcN2ZvChbQuYrkQ==
-
-"@angular-eslint/eslint-plugin-template@19.0.0-alpha.0":
-  version "19.0.0-alpha.0"
-  resolved "https://registry.npmjs.org/@angular-eslint/eslint-plugin-template/-/eslint-plugin-template-19.0.0-alpha.0.tgz"
-  integrity sha512-rfjCq0NxrwP42FY1SM3qHod/8uMdEvSdp1lUjhN8KVQE0H+cIHWHhFfWute9D+NB5uGrJ36N+inHc3mAW5spUw==
+"@angular-eslint/builder@19.0.1":
+  version "19.0.1"
+  resolved "https://registry.yarnpkg.com/@angular-eslint/builder/-/builder-19.0.1.tgz#7963dca52eb9bd12f9265d3c23a4c4d3de3b7587"
+  integrity sha512-+QbnGKkAetNl2/6TJxljzaTUUEjaRJ6LaCbGBeehMby9RVr3R8csRnuGZHxfdUBpsdJ1T/fOgwmImMUmpZSh4w==
   dependencies:
-    "@angular-eslint/bundled-angular-compiler" "19.0.0-alpha.0"
-    "@angular-eslint/utils" "19.0.0-alpha.0"
+    "@angular-devkit/architect" ">= 0.1900.0 < 0.2000.0"
+    "@angular-devkit/core" ">= 19.0.0 < 20.0.0"
+
+"@angular-eslint/bundled-angular-compiler@19.0.1":
+  version "19.0.1"
+  resolved "https://registry.yarnpkg.com/@angular-eslint/bundled-angular-compiler/-/bundled-angular-compiler-19.0.1.tgz#97bf63447f45de598af85a5a4ddee327ccbff9da"
+  integrity sha512-ENnRzQdXKKisX0G2b7FmQu1IfhvPCrpZW2I4KMXNTOEp4+eouIoUzzHgM0dsRaXwB/RUfwBblTuAx8HZHW1oxw==
+
+"@angular-eslint/eslint-plugin-template@19.0.1":
+  version "19.0.1"
+  resolved "https://registry.yarnpkg.com/@angular-eslint/eslint-plugin-template/-/eslint-plugin-template-19.0.1.tgz#ebf1de9a38538bdbc34f58d6b27fd463cd3ecd64"
+  integrity sha512-PIsv12/Rom7OUbPuSBvwtwt0hH06/cq8LMy1TQHByT2GL7/PRTn+kIrFG+eYx1IyRJXdtXjKcilLVRW8CDoFpA==
+  dependencies:
+    "@angular-eslint/bundled-angular-compiler" "19.0.1"
+    "@angular-eslint/utils" "19.0.1"
     aria-query "5.3.2"
     axobject-query "4.1.0"
 
-"@angular-eslint/eslint-plugin@19.0.0-alpha.0":
-  version "19.0.0-alpha.0"
-  resolved "https://registry.npmjs.org/@angular-eslint/eslint-plugin/-/eslint-plugin-19.0.0-alpha.0.tgz"
-  integrity sha512-6jfQKIrZJB5GygmFHKR7ZIzNoAlTFc+ynF1u4de0YbYB0YDdzGHZ35fSBd3gq+qmHxKBvLqIKtol0qqJQqj5DQ==
+"@angular-eslint/eslint-plugin@19.0.1":
+  version "19.0.1"
+  resolved "https://registry.yarnpkg.com/@angular-eslint/eslint-plugin/-/eslint-plugin-19.0.1.tgz#da0ab80412f68128cc37f8a272a19792b9c307d7"
+  integrity sha512-pjS/G65ilytiQWhpz1EU7kOyNn11ZyonRZmLgH1MoES6LW2m+a9B5+zLSd+JOQxiRIkdcVeyCzRWmku0LmHBsg==
   dependencies:
-    "@angular-eslint/bundled-angular-compiler" "19.0.0-alpha.0"
-    "@angular-eslint/utils" "19.0.0-alpha.0"
+    "@angular-eslint/bundled-angular-compiler" "19.0.1"
+    "@angular-eslint/utils" "19.0.1"
 
-"@angular-eslint/schematics@19.0.0-alpha.0":
-  version "19.0.0-alpha.0"
-  resolved "https://registry.npmjs.org/@angular-eslint/schematics/-/schematics-19.0.0-alpha.0.tgz"
-  integrity sha512-cJl+fL8RXY3L8X3vbaF4WKCQbguhzdH0GbMCumrD3+fI4JNyCbF7CHhG/XiIO8YKeWY0nP930B+XF51G3k2D8w==
+"@angular-eslint/schematics@19.0.1":
+  version "19.0.1"
+  resolved "https://registry.yarnpkg.com/@angular-eslint/schematics/-/schematics-19.0.1.tgz#79729b50edac0c47dab77be187af88603446aa18"
+  integrity sha512-vFUSujsmJySYmCsth0HTN+JAE+2GxNLQZFKSaUgcx1+TfUaEwnt8FH4tNgfOdr3oGI8QHypYqPa7vvR/QA2D/w==
   dependencies:
-    "@angular-eslint/eslint-plugin" "19.0.0-alpha.0"
-    "@angular-eslint/eslint-plugin-template" "19.0.0-alpha.0"
+    "@angular-devkit/core" ">= 19.0.0 < 20.0.0"
+    "@angular-devkit/schematics" ">= 19.0.0 < 20.0.0"
+    "@angular-eslint/eslint-plugin" "19.0.1"
+    "@angular-eslint/eslint-plugin-template" "19.0.1"
     ignore "6.0.2"
     semver "7.6.3"
     strip-json-comments "3.1.1"
 
-"@angular-eslint/template-parser@19.0.0-alpha.0":
-  version "19.0.0-alpha.0"
-  resolved "https://registry.npmjs.org/@angular-eslint/template-parser/-/template-parser-19.0.0-alpha.0.tgz"
-  integrity sha512-wzBAjZmVTvkzSw4TDbjfkT2GyQ9B0X1ESpkdQPBHolcjkNj7ux8+q/il3QVoOfz3GVusjC0Pm49FQXeuoV+qFg==
+"@angular-eslint/template-parser@19.0.1":
+  version "19.0.1"
+  resolved "https://registry.yarnpkg.com/@angular-eslint/template-parser/-/template-parser-19.0.1.tgz#99d3c96237bb2fc5638bcfe161e2240633715d2f"
+  integrity sha512-h0d9sPHxjJza+KkEBuVhxGdwWS9te65ZpQbltMzC8Lug6iusIu+bGM2UigKWU5SsFoOwfQ1/4mIJJ7H2+Em+pQ==
   dependencies:
-    "@angular-eslint/bundled-angular-compiler" "19.0.0-alpha.0"
+    "@angular-eslint/bundled-angular-compiler" "19.0.1"
     eslint-scope "^8.0.2"
 
-"@angular-eslint/utils@19.0.0-alpha.0":
-  version "19.0.0-alpha.0"
-  resolved "https://registry.npmjs.org/@angular-eslint/utils/-/utils-19.0.0-alpha.0.tgz"
-  integrity sha512-MQM5QcIuF2r9/Mbfk8/6PBNCjDgOs3wl21/l6FTi6yTcuWVOyidrUfwxe+yeDVW1X1gnChCdw9I0E+RmLg2X2Q==
+"@angular-eslint/utils@19.0.1":
+  version "19.0.1"
+  resolved "https://registry.yarnpkg.com/@angular-eslint/utils/-/utils-19.0.1.tgz#edfd1394217df20f3fed7fdcd0f65bacf3c3ca09"
+  integrity sha512-t0jlld7GhaZnvKmlqwHEhzteJ1hfTNsqhYycDO1GthXXohswtmS2uePMrD2LDUS/YyHFyDdXLjdxtSmDLifK0Q==
   dependencies:
-    "@angular-eslint/bundled-angular-compiler" "19.0.0-alpha.0"
+    "@angular-eslint/bundled-angular-compiler" "19.0.1"
 
 "@angular/animations@^19.0.0":
   version "19.0.0"
@@ -324,10 +360,10 @@
     tslib "^2.3.0"
     yargs "^17.2.1"
 
-"@angular/compiler@^19.0.0":
-  version "19.0.0"
-  resolved "https://registry.npmjs.org/@angular/compiler/-/compiler-19.0.0.tgz"
-  integrity sha512-Uw2Yy25pdqfzKsS9WofnIq1zvknlVYyy03LYO7NMKHlFWiy8q8SIXN7WKPFhiHlOfyACXipp4eZb9m3+IbOfSA==
+"@angular/compiler@^19.2.18":
+  version "19.2.18"
+  resolved "https://registry.yarnpkg.com/@angular/compiler/-/compiler-19.2.18.tgz#c86f7126c9bd757bca180b2f98d0be57462bd162"
+  integrity sha512-3MscvODxRVxc3Cs0ZlHI5Pk5rEvE80otfvxZTMksOZuPlv1B+S8MjWfc3X3jk9SbyUEzODBEH55iCaBHD48V3g==
   dependencies:
     tslib "^2.3.0"
 
@@ -7406,6 +7442,13 @@ magic-string@0.30.12:
   dependencies:
     "@jridgewell/sourcemap-codec" "^1.5.0"
 
+magic-string@0.30.17:
+  version "0.30.17"
+  resolved "https://registry.yarnpkg.com/magic-string/-/magic-string-0.30.17.tgz#450a449673d2460e5bbcfba9a61916a1714c7453"
+  integrity sha512-sNPKHvyjVf7gyjwS4xGTaW/mCnF8wnjtifKBEhxfZ7E/S8tQ0rssrwGNn6q8JH/ohItJfSQp9mBtQYuTlH5QnA==
+  dependencies:
+    "@jridgewell/sourcemap-codec" "^1.5.0"
+
 make-dir@^2.1.0:
   version "2.1.0"
   resolved "https://registry.npmjs.org/make-dir/-/make-dir-2.1.0.tgz"
@@ -10212,7 +10255,7 @@ ts-node@^10.8.1:
     v8-compile-cache-lib "^3.0.1"
     yn "3.1.1"
 
-tslib@2.8.1:
+tslib@2.8.1, tslib@^2.0.0, tslib@^2.1.0, tslib@^2.2.0, tslib@^2.3.0, tslib@^2.3.1:
   version "2.8.1"
   resolved "https://registry.npmjs.org/tslib/-/tslib-2.8.1.tgz"
   integrity sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w==
@@ -10221,16 +10264,6 @@ tslib@^1.8.1, tslib@^1.9.0:
   version "1.14.1"
   resolved "https://registry.npmjs.org/tslib/-/tslib-1.14.1.tgz"
   integrity sha512-Xni35NKzjgMrwevysHTCArtLDpPvye8zV/0E4EyYn43P7/7qvQwPh9BGkHewbMulVntbigmcT7rdX3BNo9wRJg==
-
-tslib@^2.0.0, tslib@^2.1.0, tslib@^2.2.0, tslib@^2.3.0:
-  version "2.5.0"
-  resolved "https://registry.npmjs.org/tslib/-/tslib-2.5.0.tgz"
-  integrity sha512-336iVw3rtn2BUK7ORdIAHTyxHGRIHVReokCR3XjbckJMK7ms8FysBfhLR8IXnAgy7T0PTPNBWKiH514FOW/WSg==
-
-tslib@^2.3.1:
-  version "2.6.2"
-  resolved "https://registry.npmjs.org/tslib/-/tslib-2.6.2.tgz"
-  integrity sha512-AEYxH93jGFPn/a2iVAwW87VuUIkR1FVUKB77NwMF7nBTDkDrrT/Hpt/IrCJ0QXhW27jTBDcf5ZY7w6RiqTMw2Q==
 
 tsutils@^3.21.0:
   version "3.21.0"
